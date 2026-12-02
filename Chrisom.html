@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrisom Finance Trust | Fast & Transparent Loans</title>
+    <link rel="stylesheet" href="Chrisom.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark shadow-sm py-3 sticky-top" style="background-color: #0b2545;">
+            <div class="container">
+                <!-- Brand Logo -->
+                <a href="Chrisom.html" class="navbar-brand">
+             <img src="images\chrisom-navbar-logo.jpg" alt="Chrisom Finance Trust">
+                </a>
+
+                <!-- Mobile Toggle Button -->
+                <button aria-controls="chrisomNavbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler border-0" data-bs-target="#chrisomNavbar" data-bs-toggle="collapse" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar Links & CTAs -->
+                <div class="collapse navbar-collapse" id="chrisomNavbar">
+                    <ul class="navbar-nav ms-auto my-2 my-lg-0 align-items-lg-center">
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link active fw-semibold" aria-current="page" href="Chrisom.html" style="color: #d4af37;">Home</a>
+                        </li>
+                        <li class="nav-item dropdown me-lg-4">
+                            <a class="nav-link dropdown-toggle text-white" href="#" id="loansDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Loan Products
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow" aria-labelledby="loansDropdown">
+                                <li><a class="dropdown-item" href="pages/apply.html?loan=personal">Personal Loans</a></li>
+                                <li><a class="dropdown-item" href="pages/apply.html?loan=business">Business & SME Loans</a></li>
+                                <li><a class="dropdown-item" href="pages/apply.html?loan=emergency">Emergency Quick Cash</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#calculator">Loan Calculator</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link text-white" href="pages/about.html">About Us</a>
+                        </li>
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link text-white" href="pages/contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Top-Right Currency Switcher + Action Buttons -->
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-2 mt-3 mt-lg-0">
+                        <div class="dropdown">
+                            <button class="btn btn-outline-light btn-sm px-3 py-2 fw-semibold dropdown-toggle d-flex align-items-center justify-content-between gap-1" type="button" id="currencySwitcherBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-cash-coin" style="color: #d4af37;"></i>
+                                <span id="activeCurrencyLabel">USD</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end border-0 shadow" aria-labelledby="currencySwitcherBtn">
+                                <li>
+                                    <button class="dropdown-item d-flex justify-content-between align-items-center active" type="button" data-currency-option="USD">
+                                        <span>US Dollar (USD)</span>
+                                        <small class="text-muted ms-2">$</small>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button class="dropdown-item d-flex justify-content-between align-items-center" type="button" data-currency-option="UGX">
+                                        <span>Ugandan Shilling (UGX)</span>
+                                        <small class="text-muted ms-2">UGX</small>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="pages/portal.html" class="btn btn-outline-light btn-sm px-3 py-2 fw-semibold">Client Portal</a>
+                        <a href="pages/apply.html" class="btn btn-sm px-4 py-2 fw-bold text-dark" style="background-color: #d4af37;">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION + QUICK LOAN ESTIMATOR -->
+    <section class="py-5 text-white" style="background: linear-gradient(135deg, #0b2545 0%, #133863 100%);">
+        <div class="container py-lg-5">
+            <div class="row align-items-center g-5">
+                <!-- Left Column: Value Proposition & CTAs -->
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill px-3 py-2 mb-3 fw-semibold text-dark" style="background-color: #d4af37;">
+                        Fast • Transparent • Reliable Financing
+                    </span>
+                    <h1 class="display-4 fw-bold lh-sm mb-3">
+                        Flexible Loans Built to Move Your Ambitions Forward.
+                    </h1>
+                    <p class="lead text-light opacity-75 mb-4">
+                        Whether you are scaling a business or handling an urgent personal milestone, Chrisom Finance Trust delivers tailored credit solutions with competitive rates and zero hidden fees.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="d-flex flex-column flex-sm-row gap-3 mb-5">
+                        <a href="pages/apply.html" class="btn btn-lg px-4 py-3 fw-bold text-dark shadow" style="background-color: #d4af37;">
+                            Apply for a Loan
+                        </a>
+                        <a href="#products" class="btn btn-outline-light btn-lg px-4 py-3 fw-semibold">
+                            Explore Loan Rates
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="row g-3 pt-3 border-top border-secondary">
+                        <div class="col-4">
+                            <h4 class="fw-bold mb-0" style="color: #d4af37;">24 Hrs</h4>
+                            <small class="text-light opacity-75">Fast Approval</small>
+                        </div>
+                        <div class="col-4">
+                            <h4 class="fw-bold mb-0" style="color: #d4af37;">100%</h4>
+                            <small class="text-light opacity-75">Transparent Terms</small>
+                        </div>
+                        <div class="col-4">
+                            <h4 class="fw-bold mb-0" style="color: #d4af37;">5,000+</h4>
+                            <small class="text-light opacity-75">Clients Funded</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Quick Loan Estimator Card -->
+                <div class="col-lg-5" id="calculator">
+                    <div class="card border-0 shadow-lg rounded-4 text-dark p-4 p-md-5">
+                        <h4 class="fw-bold mb-1" style="color: #0b2545;">Quick Loan Estimator</h4>
+                        <p class="text-muted small mb-4">See your estimated monthly repayment instantly.</p>
+
+                        <form>
+                            <div class="mb-3">
+                                <label for="loanType" class="form-label fw-semibold small">Loan Type</label>
+                                <select class="form-select form-select-lg fs-6" id="loanType">
+                                    <option value="personal">Personal Loan</option>
+                                    <option value="business">Business & SME Loan</option>
+                                    <option value="emergency">Emergency Quick Cash</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <label for="loanAmount" class="form-label fw-semibold small">Amount Needed</label>
+                                    <span class="fw-bold" style="color: #0b2545;" id="amountDisplay">$5,000</span>
+                                </div>
+                                <input type="range" class="form-range" min="500" max="50000" step="500" value="5000" id="loanAmount" oninput="calculateLoan()">
+                                <div class="d-flex justify-content-between text-muted" style="font-size: 0.75rem;">
+                                    <span id="minAmountLabel">$500</span>
+                                    <span id="maxAmountLabel">$50,000</span>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <label for="loanTerm" class="form-label fw-semibold small">Repayment Period</label>
+                                    <span class="fw-bold" style="color: #0b2545;" id="termDisplay">12 Months</span>
+                                </div>
+                                <input type="range" class="form-range" min="3" max="36" step="3" value="12" id="loanTerm" oninput="calculateLoan()">
+                                <div class="d-flex justify-content-between text-muted" style="font-size: 0.75rem;">
+                                    <span>3 Months</span>
+                                    <span>36 Months</span>
+                                </div>
+                            </div>
+
+                            <!-- Estimated Output Box -->
+                            <div class="p-3 rounded-3 mb-4 text-center" style="background-color: #f4f6f9;">
+                                <span class="text-muted small d-block">Estimated Monthly Payment</span>
+                                <h2 class="fw-bold mb-0" style="color: #0b2545;" id="monthlyPayment">$444.24</h2>
+                                <small class="text-muted" style="font-size: 0.75rem;">*Based on an indicative 12% APR</small>
+                            </div>
+
+                            <a href="pages/apply.html" class="btn w-100 py-3 fw-bold text-white" style="background-color: #0b2545;">
+                                Continue with This Estimate
+                            </a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOAN PRODUCTS SECTION -->
+    <section class="py-5 bg-light" id="products">
+        <div class="container py-lg-4">
+            <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+                <span class="text-uppercase fw-bold small" style="color: #d4af37;">Our Solutions</span>
+                <h2 class="fw-bold mt-1" style="color: #0b2545;">Tailored Financing for Every Stage</h2>
+                <p class="text-muted">Choose a loan plan designed around your cash flow, timeline, and goals.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+                        <div class="rounded-3 d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px; background-color: rgba(11, 37, 69, 0.1); color: #0b2545;">
+                            <i class="bi bi-person-check fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0b2545;">Personal Loans</h5>
+                        <p class="text-muted small mb-4">Cover tuition, home renovations, medical bills, or major life events with fixed monthly repayments.</p>
+                        <ul class="list-unstyled small text-muted mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Borrow <span class="loan-range" data-usd-min="500" data-usd-max="25000">$500 – $25,000</span></li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Terms from 3 to 36 months</li>
+                            <li><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>No early repayment penalties</li>
+                        </ul>
+                        <a href="pages/apply.html?loan=personal" class="btn btn-outline-dark mt-auto fw-semibold">Apply for Personal</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow rounded-4 p-4 position-relative" style="border-top: 4px solid #d4af37 !important;">
+                        <span class="badge position-absolute top-0 end-0 m-3 text-dark fw-bold" style="background-color: #d4af37;">Most Popular</span>
+                        <div class="rounded-3 d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px; background-color: #0b2545; color: #d4af37;">
+                            <i class="bi bi-briefcase fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0b2545;">Business & SME Loans</h5>
+                        <p class="text-muted small mb-4">Expand inventory, purchase equipment, or bridge working capital gaps without stalling operations.</p>
+                        <ul class="list-unstyled small text-muted mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Borrow <span class="loan-range" data-usd-min="2000" data-usd-max="50000">$2,000 – $50,000</span></li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Dedicated business advisor</li>
+                            <li><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Flexible seasonal schedules</li>
+                        </ul>
+                        <a href="pages/apply.html?loan=business" class="btn text-white mt-auto fw-semibold" style="background-color: #0b2545;">Apply for Business</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+                        <div class="rounded-3 d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px; background-color: rgba(11, 37, 69, 0.1); color: #0b2545;">
+                            <i class="bi bi-lightning-charge fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0b2545;">Emergency Quick Cash</h5>
+                        <p class="text-muted small mb-4">When unexpected expenses arise, get rapid verification and same-day disbursement directly to your account.</p>
+                        <ul class="list-unstyled small text-muted mb-4">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Borrow <span class="loan-range" data-usd-min="500" data-usd-max="5000">$500 – $5,000</span></li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Approval in under 24 hours</li>
+                            <li><i class="bi bi-check-circle-fill me-2" style="color: #d4af37;"></i>Minimal paperwork required</li>
+                        </ul>
+                        <a href="pages/apply.html?loan=emergency" class="btn btn-outline-dark mt-auto fw-semibold">Get Quick Cash</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SNIPPET SECTION -->
+    <section class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="p-4 p-md-5 rounded-4 text-white shadow" style="background-color: #0b2545;">
+                        <span class="badge text-dark fw-bold mb-3" style="background-color: #d4af37;">Our Promise</span>
+                        <h3 class="fw-bold mb-3">"Banking built on trust, clarity, and human support—not fine print."</h3>
+                        <p class="text-light opacity-75 mb-4">
+                            Since our founding, Chrisom Finance Trust has helped thousands of individuals and small business owners access fair capital without predatory fees or endless red tape.
+                        </p>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top border-secondary">
+                            <div>
+                                <h6 class="fw-bold mb-0" style="color: #d4af37;">Licensed & Regulated</h6>
+                                <small class="text-light opacity-75">Committed to responsible lending standards</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <span class="text-uppercase fw-bold small" style="color: #d4af37;">About Chrisom Finance Trust</span>
+                    <h2 class="fw-bold mt-1 mb-3" style="color: #0b2545;">A Financial Partner That Puts People First</h2>
+                    <p class="text-muted mb-4">
+                        Traditional lenders often overlook hardworking entrepreneurs and everyday families due to rigid bureaucracy. We combine modern digital speed with personalized credit assessments to get you funded fairly.
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-shield-check fs-5" style="color: #d4af37;"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1" style="color: #0b2545;">No Hidden Charges</h6>
+                                    <p class="text-muted small mb-0">Every fee and interest rate is shown upfront before you sign.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-2">
+                                <i class="bi bi-headset fs-5" style="color: #d4af37;"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-1" style="color: #0b2545;">Dedicated Advisors</h6>
+                                    <p class="text-muted small mb-0">Real loan officers ready to guide you at every step.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="pages/about.html" class="btn px-4 py-2 fw-bold text-white" style="background-color: #0b2545;">
+                        Learn More About Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT REVIEWS / TESTIMONIALS SECTION -->
+    <section class="py-5 bg-light">
+        <div class="container py-lg-4">
+            <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+                <span class="text-uppercase fw-bold small" style="color: #d4af37;">Client Stories</span>
+                <h2 class="fw-bold mt-1" style="color: #0b2545;">Trusted by Everyday Borrowers & Business Owners</h2>
+                <p class="text-muted">See what our clients say about working with Chrisom Finance Trust.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Review 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+                        <div class="mb-3" style="color: #d4af37;">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small mb-4">
+                            "Chrisom Finance Trust approved my SME inventory loan in less than 24 hours. The repayment schedule matched my monthly sales cycle perfectly, with zero surprise charges."
+                        </p>
+                        <div class="mt-auto d-flex align-items-center gap-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 44px; height: 44px; background-color: #0b2545;">
+                                DM
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-0 small" style="color: #0b2545;">David Mukasa</h6>
+                                <small class="text-muted">Retail Store Owner</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+                        <div class="mb-3" style="color: #d4af37;">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small mb-4">
+                            "When I had an urgent family medical expense, their Emergency Quick Cash team walked me through everything calmly. The funds hit my account the very next morning."
+                        </p>
+                        <div class="mt-auto d-flex align-items-center gap-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 44px; height: 44px; background-color: #0b2545;">
+                                SN
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-0 small" style="color: #0b2545;">Sarah Namukasa</h6>
+                                <small class="text-muted">Healthcare Administrator</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+                        <div class="mb-3" style="color: #d4af37;">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small mb-4">
+                            "The loan estimator on the site matched my exact monthly payment down to the dollar. Honest, professional, and far easier to deal with than traditional banks."
+                        </p>
+                        <div class="mt-auto d-flex align-items-center gap-3">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width: 44px; height: 44px; background-color: #0b2545;">
+                                JO
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-0 small" style="color: #0b2545;">James Ochieng</h6>
+                                <small class="text-muted">Logistics Contractor</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION (CTA) BANNER -->
+    <section class="py-5 text-white" style="background: linear-gradient(135deg, #0b2545 0%, #133863 100%);">
+        <div class="container py-3">
+            <div class="row align-items-center justify-content-between g-4">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold mb-2">Ready to Take the Next Step?</h2>
+                    <p class="text-light opacity-75 mb-0">
+                        Check your eligibility in minutes without affecting your credit score. Fast decisions and transparent terms guaranteed.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-column flex-sm-row justify-content-lg-end gap-3">
+                        <a href="pages/apply.html" class="btn btn-lg px-4 py-3 fw-bold text-dark shadow" style="background-color: #d4af37;">
+                            Apply Now
+                        </a>
+                        <a href="pages/contact.html" class="btn btn-outline-light btn-lg px-4 py-3 fw-semibold">
+                            Talk to Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-white pt-5 pb-4" style="background-color: #071930;">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <!-- Brand Column -->
+                <div class="col-lg-4">
+                    <a class="navbar-brand fw-bold d-block mb-3" href="Chrisom.html">
+                        <span class="tracking-wide text-white">CHRISOM <span style="color: #d4af37;">FINANCE TRUST</span></span>
+                    </a>
+                    <p class="text-light opacity-75 small mb-3">
+                        Empowering individuals and growing businesses with fast, transparent, and responsible financing solutions.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="pages/contact.html" class="text-white opacity-75" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="pages/contact.html" class="text-white opacity-75" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+                        <a href="pages/contact.html" class="text-white opacity-75" aria-label="Twitter"><i class="bi bi-twitter-x fs-5"></i></a>
+                        <a href="pages/contact.html" class="text-white opacity-75" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Company</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="Chrisom.html" class="text-light opacity-75 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="pages/about.html" class="text-light opacity-75 text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="pages/contact.html" class="text-light opacity-75 text-decoration-none">Contact</a></li>
+                        <li><a href="pages/portal.html" class="text-light opacity-75 text-decoration-none">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Loan Products -->
+                <div class="col-6 col-lg-3">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Loan Products</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="pages/apply.html?loan=personal" class="text-light opacity-75 text-decoration-none">Personal Loans</a></li>
+                        <li class="mb-2"><a href="pages/apply.html?loan=business" class="text-light opacity-75 text-decoration-none">Business & SME Loans</a></li>
+                        <li class="mb-2"><a href="pages/apply.html?loan=emergency" class="text-light opacity-75 text-decoration-none">Emergency Quick Cash</a></li>
+                        <li><a href="#calculator" class="text-light opacity-75 text-decoration-none">Loan Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Contact Us</h6>
+                    <ul class="list-unstyled small text-light opacity-75">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2" style="color: #d4af37;"></i>Plot 24, Financial Plaza, Kampala</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2" style="color: #d4af37;"></i>+257 773 434 207</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2" style="color: #d4af37;"></i>ashabamathewk@gmail.com</li>
+                        <li><i class="bi bi-clock me-2" style="color: #d4af37;"></i>Mon – Fri: 8:00 AM – 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Legal & Copyright -->
+            <div class="row pt-4 align-items-center small text-light opacity-75">
+                <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                    &copy; 2026 Chrisom Finance Trust. All rights reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="pages/about.html#privacy" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="pages/about.html#terms" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="pages/about.html#disclosures" class="text-light text-decoration-none">Lending Disclosures</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Vanilla JS for Currency Switcher & Live Loan Calculator -->
+    <script>
+        const USD_TO_UGX = 3700;
+        const CURRENCY_STORAGE_KEY = 'chrisom_currency';
+
+        const CURRENCY_CONFIG = {
+            USD: {
+                code: 'USD',
+                min: 500,
+                max: 50000,
+                step: 500,
+                defaultValue: 5000,
+                formatWhole: (val) => '$' + Math.round(val).toLocaleString(),
+                formatPayment: (val) => '$' + val.toFixed(2)
+            },
+            UGX: {
+                code: 'UGX',
+                min: 500 * USD_TO_UGX,
+                max: 50000 * USD_TO_UGX,
+                step: 500 * USD_TO_UGX,
+                defaultValue: 5000 * USD_TO_UGX,
+                formatWhole: (val) => 'UGX ' + Math.round(val).toLocaleString(),
+                formatPayment: (val) => 'UGX ' + Math.round(val).toLocaleString()
+            }
+        };
+
+        let currentCurrency = localStorage.getItem(CURRENCY_STORAGE_KEY) === 'UGX' ? 'UGX' : 'USD';
+
+        function syncSliderToCurrency(nextCurrency) {
+            const slider = document.getElementById('loanAmount');
+            const prevConfig = CURRENCY_CONFIG[currentCurrency];
+            const nextConfig = CURRENCY_CONFIG[nextCurrency];
+            const currentVal = parseFloat(slider.value) || prevConfig.defaultValue;
+
+            // Convert current slider value to USD, then to target currency
+            const amountInUsd = currentCurrency === 'UGX' ? currentVal / USD_TO_UGX : currentVal;
+            const convertedVal = nextCurrency === 'UGX' ? amountInUsd * USD_TO_UGX : amountInUsd;
+            const snappedVal = Math.min(
+                nextConfig.max,
+                Math.max(nextConfig.min, Math.round(convertedVal / nextConfig.step) * nextConfig.step)
+            );
+
+            currentCurrency = nextCurrency;
+            localStorage.setItem(CURRENCY_STORAGE_KEY, currentCurrency);
+
+            slider.min = nextConfig.min;
+            slider.max = nextConfig.max;
+            slider.step = nextConfig.step;
+            slider.value = snappedVal;
+
+            document.getElementById('activeCurrencyLabel').innerText = nextConfig.code;
+            document.getElementById('minAmountLabel').innerText = nextConfig.formatWhole(nextConfig.min);
+            document.getElementById('maxAmountLabel').innerText = nextConfig.formatWhole(nextConfig.max);
+
+            document.querySelectorAll('[data-currency-option]').forEach((btn) => {
+                btn.classList.toggle('active', btn.getAttribute('data-currency-option') === nextCurrency);
+            });
+
+            updateProductRanges();
+            calculateLoan();
+        }
+
+        function updateProductRanges() {
+            const cfg = CURRENCY_CONFIG[currentCurrency];
+            document.querySelectorAll('.loan-range').forEach((el) => {
+                const minUsd = parseFloat(el.getAttribute('data-usd-min'));
+                const maxUsd = parseFloat(el.getAttribute('data-usd-max'));
+                const minDisplay = currentCurrency === 'UGX' ? minUsd * USD_TO_UGX : minUsd;
+                const maxDisplay = currentCurrency === 'UGX' ? maxUsd * USD_TO_UGX : maxUsd;
+                el.innerText = `${cfg.formatWhole(minDisplay)} – ${cfg.formatWhole(maxDisplay)}`;
+            });
+        }
+
+        function calculateLoan() {
+            const cfg = CURRENCY_CONFIG[currentCurrency];
+            const amount = parseFloat(document.getElementById('loanAmount').value);
+            const months = parseInt(document.getElementById('loanTerm').value);
+            const annualRate = 0.12;
+            const monthlyRate = annualRate / 12;
+
+            const payment = (amount * monthlyRate) / (1 - Math.pow(1 + monthlyRate, -months));
+
+            document.getElementById('amountDisplay').innerText = cfg.formatWhole(amount);
+            document.getElementById('termDisplay').innerText = months + (months === 1 ? ' Month' : ' Months');
+            document.getElementById('monthlyPayment').innerText = cfg.formatPayment(payment);
+        }
+
+        document.querySelectorAll('[data-currency-option]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const selected = btn.getAttribute('data-currency-option');
+                syncSliderToCurrency(selected);
+            });
+        });
+
+        // Initialize currency display on load
+        const initialCurrency = currentCurrency;
+        currentCurrency = 'USD';
+        syncSliderToCurrency(initialCurrency);
+    </script>
+</body>
+</html>

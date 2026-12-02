@@ -1,0 +1,312 @@
+/* =========================================================
+   CHRISOM FINANCE TRUST — CUSTOM STYLESHEET
+   ========================================================= */
+
+/* Google Font Import: Clean, authoritative typography */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+	--cft-navy: #0b2545;
+	--cft-navy-light: #133863;
+	--cft-navy-dark: #071930;
+	--cft-gold: #d4af37;
+	--cft-gold-hover: #e2be47;
+	--cft-surface: #f4f6f9;
+	--cft-transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Global Smoothness & Typography */
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+	color: #1e293b;
+	background-color: #ffffff;
+	-webkit-font-smoothing: antialiased;
+	overflow-x: hidden;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* =========================================================
+   KEYFRAME ANIMATIONS
+   ========================================================= */
+@keyframes fadeInDown {
+	from {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(18px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes subtleFloat {
+	0%, 100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-5px);
+	}
+}
+
+/* =========================================================
+   NAVBAR STYLING & HOVER EFFECTS
+   ========================================================= */
+.navbar {
+	transition: var(--cft-transition);
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	backdrop-filter: blur(8px);
+}
+
+.navbar-brand {
+	letter-spacing: 0.5px;
+	transition: var(--cft-transition);
+}
+
+.navbar-brand:hover {
+	opacity: 0.95;
+	transform: translateY(-1px);
+}
+
+/* Animated Underline on Standard Nav Links ONLY (avoids dropdown caret conflict) */
+.navbar-nav .nav-link:not(.dropdown-toggle) {
+	position: relative;
+	font-weight: 500;
+	padding-bottom: 0.4rem;
+	transition: color 0.25s ease;
+}
+
+.navbar-nav .nav-link:not(.dropdown-toggle)::after {
+	content: '';
+	position: absolute;
+	width: 0;
+	height: 2px;
+	bottom: 0;
+	left: 0;
+	background-color: var(--cft-gold);
+	transition: width 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.navbar-nav .nav-link:not(.dropdown-toggle):hover::after,
+.navbar-nav .nav-link:not(.dropdown-toggle).active::after {
+	width: 100%;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+	color: var(--cft-gold) !important;
+}
+
+/* Smooth Dropdown Caret Rotation & Menu */
+.navbar-nav .dropdown-toggle::after {
+	transition: transform 0.25s ease;
+	vertical-align: 0.18em;
+}
+
+.navbar-nav .dropdown-toggle.show::after {
+	transform: rotate(180deg);
+}
+
+.dropdown-menu {
+	border-radius: 0.75rem;
+	padding: 0.6rem;
+	margin-top: 0.75rem !important;
+	animation: fadeInDown 0.22s ease forwards;
+}
+
+.dropdown-item {
+	border-radius: 0.5rem;
+	padding: 0.55rem 1rem;
+	font-weight: 500;
+	color: var(--cft-navy);
+	transition: var(--cft-transition);
+}
+
+.dropdown-item:hover {
+	background-color: var(--cft-surface);
+	color: var(--cft-navy);
+	transform: translateX(4px);
+}
+
+/* =========================================================
+   HERO ENTRANCE & ACCENTS
+   ========================================================= */
+.display-4,
+.display-5,
+.display-6 {
+	animation: fadeInUp 0.6s ease both;
+}
+
+.lead {
+	animation: fadeInUp 0.75s ease both;
+}
+
+.badge.rounded-pill {
+	animation: subtleFloat 3.5s ease-in-out infinite;
+}
+
+/* =========================================================
+   BUTTONS & INTERACTIVE CONTROLS
+   ========================================================= */
+.btn {
+	border-radius: 0.5rem;
+	transition: var(--cft-transition);
+	letter-spacing: 0.2px;
+}
+
+.btn:active {
+	transform: scale(0.98) !important;
+}
+
+/* Gold Primary CTA Buttons */
+.btn[style*="#d4af37"]:hover {
+	background-color: var(--cft-gold-hover) !important;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35) !important;
+}
+
+/* Navy Submit Button */
+.btn[style*="#0b2545"]:hover {
+	background-color: var(--cft-navy-light) !important;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(11, 37, 69, 0.3) !important;
+}
+
+/* Outline Light Buttons */
+.btn-outline-light:hover {
+	background-color: rgba(255, 255, 255, 0.12);
+	color: #ffffff;
+	border-color: #ffffff;
+	transform: translateY(-2px);
+}
+
+/* =========================================================
+   CARDS, ICONS & LOAN CALCULATOR
+   ========================================================= */
+.card {
+	transition: var(--cft-transition);
+}
+
+.card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 20px 40px rgba(7, 25, 48, 0.16) !important;
+}
+
+/* Subtle icon scale on card hover */
+.card:hover .bi {
+	transform: scale(1.08);
+	transition: transform 0.25s ease;
+}
+
+.card .bi {
+	display: inline-block;
+	transition: transform 0.25s ease;
+}
+
+/* Footer social links hover */
+footer a:hover .bi {
+	color: var(--cft-gold);
+	transform: translateY(-2px);
+}
+
+/* Form Select Focus State */
+.form-select,
+.form-control {
+	border-radius: 0.5rem;
+	border: 1px solid #cbd5e1;
+	transition: var(--cft-transition);
+}
+
+.form-select:focus,
+.form-control:focus {
+	border-color: var(--cft-gold);
+	box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.2);
+}
+
+/* Custom Branded Range Sliders */
+.form-range::-webkit-slider-runnable-track {
+	background-color: #e2e8f0;
+	height: 6px;
+	border-radius: 999px;
+}
+
+.form-range::-webkit-slider-thumb {
+	background-color: var(--cft-navy);
+	border: 2px solid var(--cft-gold);
+	width: 18px;
+	height: 18px;
+	margin-top: -6px;
+	transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.form-range::-webkit-slider-thumb:hover {
+	background-color: var(--cft-gold);
+	transform: scale(1.18);
+	cursor: pointer;
+}
+
+.form-range:focus::-webkit-slider-thumb {
+	box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.25);
+}
+
+/* Firefox Range Slider Support */
+.form-range::-moz-range-track {
+	background-color: #e2e8f0;
+	height: 6px;
+	border-radius: 999px;
+}
+
+.form-range::-moz-range-thumb {
+	background-color: var(--cft-navy);
+	border: 2px solid var(--cft-gold);
+	width: 18px;
+	height: 18px;
+	transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.form-range::-moz-range-thumb:hover {
+	background-color: var(--cft-gold);
+	transform: scale(1.18);
+	cursor: pointer;
+}
+.navbar {
+    min-height: 97px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    margin-right: 50px;
+}
+
+.navbar-brand img {
+    width: 260px;
+    height: 60px;
+    object-fit: contain;
+    margin-top: -20px; 
+}

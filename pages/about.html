@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Chrisom Finance Trust</title>
+    <link rel="stylesheet" href="../Chrisom.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        .team-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .team-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 1rem 2rem rgba(11, 37, 69, 0.12) !important;
+        }
+        .team-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            background-color: #e9ecef;
+        }
+        .team-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform 0.35s ease;
+        }
+        .team-card:hover .team-img-wrapper img {
+            transform: scale(1.04);
+        }
+        .founder-portrait-frame {
+            aspect-ratio: 1 / 1;
+            max-width: 380px;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            border: 4px solid #d4af37;
+            box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.28);
+            background-color: #133863;
+        }
+        .founder-portrait-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+        .founder-quote-mark {
+            font-size: 4rem;
+            line-height: 0.6;
+            color: #d4af37;
+            font-family: Georgia, serif;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark shadow-sm py-3 sticky-top" style="background-color: #0b2545;">
+            <div class="container">
+                <!-- Brand Logo -->
+               <a href="Chrisom.html" class="navbar-brand">
+             <img src="../images/chrisom-navbar-logo.jpg" alt="Chrisom Finance Trust">
+                </a>
+
+                <!-- Mobile Toggle Button -->
+                <button aria-controls="chrisomNavbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler border-0" data-bs-target="#chrisomNavbar" data-bs-toggle="collapse" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar Links & CTAs -->
+                <div class="collapse navbar-collapse" id="chrisomNavbar">
+                    <ul class="navbar-nav ms-auto my-2 my-lg-0 align-items-lg-center">
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link text-white" href="../Chrisom.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown me-lg-4">
+                            <a class="nav-link dropdown-toggle text-white" href="#" id="loansDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Loan Products
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow" aria-labelledby="loansDropdown">
+                                <li><a class="dropdown-item" href="apply.html?loan=personal">Personal Loans</a></li>
+                                <li><a class="dropdown-item" href="apply.html?loan=business">Business &amp; SME Loans</a></li>
+                                <li><a class="dropdown-item" href="apply.html?loan=emergency">Emergency Quick Cash</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="../Chrisom.html#calculator">Loan Calculator</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link active fw-semibold" aria-current="page" href="about.html" style="color: #d4af37;">About Us</a>
+                        </li>
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link text-white" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Top-Right Currency Switcher + Action Buttons -->
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-2 mt-3 mt-lg-0">
+                        <div class="dropdown">
+                            <button class="btn btn-outline-light btn-sm px-3 py-2 fw-semibold dropdown-toggle d-flex align-items-center justify-content-between gap-1" type="button" id="currencySwitcherBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-cash-coin" style="color: #d4af37;"></i>
+                                <span id="activeCurrencyLabel">USD</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end border-0 shadow" aria-labelledby="currencySwitcherBtn">
+                                <li>
+                                    <button class="dropdown-item d-flex justify-content-between align-items-center active" type="button" data-currency-option="USD">
+                                        <span>US Dollar (USD)</span>
+                                        <small class="text-muted ms-2">$</small>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button class="dropdown-item d-flex justify-content-between align-items-center" type="button" data-currency-option="UGX">
+                                        <span>Ugandan Shilling (UGX)</span>
+                                        <small class="text-muted ms-2">UGX</small>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="portal.html" class="btn btn-outline-light btn-sm px-3 py-2 fw-semibold">Client Portal</a>
+                        <a href="apply.html" class="btn btn-sm px-4 py-2 fw-bold text-dark" style="background-color: #d4af37;">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER BANNER -->
+    <section class="py-5 text-white" style="background: linear-gradient(135deg, #0b2545 0%, #133863 100%);">
+        <div class="container py-lg-4 text-center">
+            <span class="badge rounded-pill px-3 py-2 mb-3 fw-semibold text-dark" style="background-color: #d4af37;">
+                Our Story &amp; Mission
+            </span>
+            <h1 class="display-5 fw-bold mb-3">Empowering Progress Through Honest Credit</h1>
+            <p class="lead text-light opacity-75 mx-auto mb-0" style="max-width: 700px;">
+                Headquartered in Kampala, we bridge the gap between everyday ambition and accessible capital with transparent terms, rapid approvals, and human-centered service.
+            </p>
+        </div>
+    </section>
+
+    <!-- WHO WE ARE & MISSION -->
+    <section class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="text-uppercase fw-bold small" style="color: #d4af37;">Who We Are</span>
+                    <h2 class="fw-bold mt-1 mb-3" style="color: #0b2545;">Built to Serve Hardworking Individuals &amp; Growing Businesses</h2>
+                    <p class="text-muted mb-3">
+                        Founded by Christopher Omuron, Chrisom Finance Trust was established with a straightforward goal: to make reliable financing accessible across Uganda without the endless paperwork, opaque charges, and rigid gatekeeping common in traditional banking.
+                    </p>
+                    <p class="text-muted mb-4">
+                        Whether you are an SME owner restocking inventory, a parent covering school fees, or a salaried professional handling an unexpected emergency, we evaluate your real potential and craft repayment schedules that fit your cash flow in either UGX or USD.
+                    </p>
+
+                    <div class="row g-3">
+                        <div class="col-4">
+                            <div class="p-3 rounded-3 border-start border-4 bg-light h-100" style="border-color: #d4af37 !important;">
+                                <h3 class="fw-bold mb-0" style="color: #0b2545;">5,000+</h3>
+                                <small class="text-muted">Loans Disbursed</small>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="p-3 rounded-3 border-start border-4 bg-light h-100" style="border-color: #0b2545 !important;">
+                                <h3 class="fw-bold mb-0" style="color: #0b2545;">98%</h3>
+                                <small class="text-muted">Client Satisfaction</small>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="p-3 rounded-3 border-start border-4 bg-light h-100" style="border-color: #d4af37 !important;">
+                                <h3 class="fw-bold mb-0" style="color: #0b2545;">&lt;24h</h3>
+                                <small class="text-muted">Approval Window</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission & Vision Cards -->
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 mb-4" style="background-color: #0b2545; color: white;">
+                        <div class="d-flex align-items-center gap-3 mb-2">
+                            <i class="bi bi-bullseye fs-3" style="color: #d4af37;"></i>
+                            <h4 class="fw-bold mb-0">Our Mission</h4>
+                        </div>
+                        <p class="text-light opacity-75 mb-0">
+                            To deliver fast, ethical, and transparent credit solutions that empower individuals and SMEs to achieve financial stability and sustainable growth.
+                        </p>
+                    </div>
+
+                    <div class="card border-0 shadow-sm rounded-4 p-4 bg-light mb-4">
+                        <div class="d-flex align-items-center gap-3 mb-2">
+                            <i class="bi bi-eye fs-3" style="color: #0b2545;"></i>
+                            <h4 class="fw-bold mb-0" style="color: #0b2545;">Our Vision</h4>
+                        </div>
+                        <p class="text-muted mb-0">
+                            To be Uganda's most trusted non-bank financial partner, recognized for integrity, speed, and genuine customer advocacy.
+                        </p>
+                    </div>
+
+                    <div class="card border-0 shadow-sm rounded-4 p-4 bg-light">
+                        <div class="d-flex align-items-center gap-3 mb-2">
+                            <i class="bi bi-patch-check fs-3" style="color: #d4af37;"></i>
+                            <h4 class="fw-bold mb-0" style="color: #0b2545;">Regulatory Commitment</h4>
+                        </div>
+                        <p class="text-muted mb-0">
+                            Operating strictly in line with the Tier 4 Microfinance Institutions and Money Lenders Act, Cap. 61, and UMRA consumer protection standards.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOUNDER'S REMARKS FEATURE SECTION -->
+    <section class="py-5 text-white" id="founder-remarks" style="background: linear-gradient(135deg, #071930 0%, #0b2545 55%, #12345d 100%);">
+        <div class="container py-lg-5">
+            <div class="row align-items-center g-5">
+                <!-- Founder Portrait & Quick Credentials -->
+                <div class="col-lg-5 text-center text-lg-start">
+                    <div class="founder-portrait-frame mx-auto mx-lg-0 mb-4">
+                        <img src="../images/Christopher Omuron.jpg" alt="Christopher Omuron, Founder & Chief Executive Officer of Chrisom Finance Trust">
+                    </div>
+                    <span class="badge rounded-pill px-3 py-2 mb-2 text-dark fw-bold" style="background-color: #d4af37;">
+                        Founder &amp; Chief Executive Officer
+                    </span>
+                    <h3 class="fw-bold text-white mb-1">Christopher Omuron</h3>
+                    <p class="text-light opacity-75 small mb-3">Chrisom Finance Trust &bull; Kampala, Uganda</p>
+                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2">
+                        <span class="badge bg-dark bg-opacity-50 border border-secondary px-3 py-2 fw-normal">
+                            <i class="bi bi-shield-check me-1" style="color: #d4af37;"></i> Ethical Lending Advocate
+                        </span>
+                        <span class="badge bg-dark bg-opacity-50 border border-secondary px-3 py-2 fw-normal">
+                            <i class="bi bi-briefcase me-1" style="color: #d4af37;"></i> SME Growth Champion
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Founder's Full Remarks -->
+                <div class="col-lg-7">
+                    <span class="text-uppercase fw-bold small" style="color: #d4af37;">Remarks from the Founder</span>
+                    <h2 class="display-6 fw-bold text-white mt-1 mb-4">
+                        &ldquo;Credit Should Be a Bridge to Opportunity, Never a Burden.&rdquo;
+                    </h2>
+
+                    <div class="p-4 p-md-5 rounded-4 shadow-lg" style="background-color: rgba(255, 255, 255, 0.05); border-left: 4px solid #d4af37;">
+                        <div class="founder-quote-mark mb-3">&ldquo;</div>
+
+                        <p class="text-light mb-3">
+                            Welcome to Chrisom Finance Trust. When we set out to build this institution, we did so after seeing countless capable entrepreneurs, traders, parents, and working professionals held back—not by a lack of drive or honesty, but by slow processes, confusing terms, and financing that did not respect how real income is earned.
+                        </p>
+
+                        <p class="text-light mb-3">
+                            Too often, borrowers are forced to choose between rigid institutions that take weeks to say &ldquo;no&rdquo; and informal lenders that charge punishing rates with little clarity. At Chrisom Finance Trust, we chose a different path: <strong style="color: #d4af37;">clarity first, speed with responsibility, and dignity in every interaction</strong>.
+                        </p>
+
+                        <p class="text-light mb-3">
+                            Every loan we approve is an act of partnership. Whether a shop owner in Kampala is expanding stock ahead of a busy season, a family is bridging an urgent expense, or a professional is structuring a personal milestone, we take the time to listen, explain every figure in plain language, and set repayment terms that a borrower can realistically sustain.
+                        </p>
+
+                        <p class="text-light mb-4">
+                            Alongside our Co-Founder and Head of Operations, Ashaba Mathew, and our dedicated credit and client relations team, we remain accountable to high standards of governance, borrower protection, and long-term trust. Thank you for placing your confidence in us—we look forward to growing with you.
+                        </p>
+
+                        <div class="pt-3 border-top border-secondary d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+                            <div>
+                                <div class="fw-bold fs-5 text-white">Christopher Omuron</div>
+                                <div class="small" style="color: #d4af37;">Founder &amp; CEO, Chrisom Finance Trust</div>
+                            </div>
+                            <a href="apply.html" class="btn px-4 py-2 fw-bold text-dark" style="background-color: #d4af37;">
+                                Start Your Application <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP & TEAM SECTION -->
+    <section class="py-5 bg-light border-top border-bottom" id="team">
+        <div class="container py-lg-4">
+            <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+                <span class="text-uppercase fw-bold small" style="color: #d4af37;">Leadership &amp; People</span>
+                <h2 class="fw-bold mt-1" style="color: #0b2545;">Meet the Team Behind Chrisom Finance Trust</h2>
+                <p class="text-muted mb-0">
+                    Real people making fair credit decisions. Our leadership and advisory team combine deep financial expertise with a commitment to personal service.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Member 1: Christopher Omuron -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden team-card">
+                        <div class="team-img-wrapper">
+                            <img src="../images/Christopher Omuron.jpg" alt="Christopher Omuron - Founder & Chief Executive Officer">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <span class="badge align-self-start mb-2 text-dark fw-semibold" style="background-color: #d4af37;">Founder &amp; CEO</span>
+                            <h5 class="fw-bold mb-1" style="color: hsl(213, 72%, 16%);">Christopher Omuron</h5>
+                            <p class="text-muted small mb-3">
+                                Visionary founder dedicated to closing the SME and personal credit gap in Uganda through ethical, transparent lending practices.
+                            </p>
+                            <div class="mt-auto pt-2 border-top d-flex justify-content-between align-items-center">
+                                <div class="d-flex gap-3">
+                                    <a href="contact.html" class="text-decoration-none" style="color: #0b2545;" aria-label="Christopher Omuron LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                    <a href="mailto:ashabamathewk@gmail.com" class="text-decoration-none" style="color: #0b2545;" aria-label="Email Christopher Omuron"><i class="bi bi-envelope"></i></a>
+                                </div>
+                                <a href="#founder-remarks" class="small fw-semibold text-decoration-none" style="color: #0b2545;">Read Remarks &uarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 2: Ashaba Mathew -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden team-card">
+                        <div class="team-img-wrapper">
+                            <img src="../images/Ashaba Mathew.jpg" alt="Ashaba Mathew - Co-Founder & Head of Operations">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <span class="badge align-self-start mb-2 text-white fw-semibold" style="background-color: #0b2545;">Co-Founder &amp; Operations</span>
+                            <h5 class="fw-bold mb-1" style="color: #0b2545;">Ashaba Mathew</h5>
+                            <p class="text-muted small mb-3">
+                                Oversees day-to-day lending operations, digital onboarding systems, and rapid disbursement workflows to ensure seamless client experiences.
+                            </p>
+                            <div class="mt-auto pt-2 border-top d-flex gap-3">
+                                <a href="contact.html" class="text-decoration-none" style="color: #0b2545;" aria-label="Ashaba Mathew LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="mailto:ashabamathewk@gmail.com" class="text-decoration-none" style="color: #0b2545;" aria-label="Email Ashaba Mathew"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 3: Sarah Namukasa -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden team-card">
+                        <div class="team-img-wrapper">
+                            <img src="../images/Sarah Namukasa.jpg" alt="Sarah Namukasa - Senior Credit & Risk Manager">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <span class="badge align-self-start mb-2 text-white fw-semibold" style="background-color: #0b2545;">Credit &amp; Risk Manager</span>
+                            <h5 class="fw-bold mb-1" style="color: #0b2545;">Sarah Namukasa</h5>
+                            <p class="text-muted small mb-3">
+                                Leads responsible underwriting, borrower affordability assessments, and UMRA compliance standards to protect both clients and capital.
+                            </p>
+                            <div class="mt-auto pt-2 border-top d-flex gap-3">
+                                <a href="contact.html" class="text-decoration-none" style="color: #0b2545;" aria-label="Sarah Namukasa LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="mailto:ashabamathewk@gmail.com" class="text-decoration-none" style="color: #0b2545;" aria-label="Email Sarah Namukasa"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 4: David Kato -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden team-card">
+                        <div class="team-img-wrapper">
+                            <img src="../images/David Kato.jpg" alt="David Kato - Lead Client Relations & Loans Officer">
+                        </div>
+                        <div class="card-body p-4 d-flex flex-column">
+                            <span class="badge align-self-start mb-2 text-white fw-semibold" style="background-color: #0b2545;">Lead Loans Officer</span>
+                            <h5 class="fw-bold mb-1" style="color: #0b2545;">David Kato</h5>
+                            <p class="text-muted small mb-3">
+                                Guides personal and SME applicants from initial inquiry through Key Facts review, ensuring every borrower understands their repayment plan.
+                            </p>
+                            <div class="mt-auto pt-2 border-top d-flex gap-3">
+                                <a href="contact.html" class="text-decoration-none" style="color: #0b2545;" aria-label="David Kato LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="mailto:ashabamathewk@gmail.com" class="text-decoration-none" style="color: #0b2545;" aria-label="Email David Kato"><i class="bi bi-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE VALUES -->
+    <section class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+                <span class="text-uppercase fw-bold small" style="color: #d4af37;">What Drives Us</span>
+                <h2 class="fw-bold mt-1" style="color: #0b2545;">Our Core Principles</h2>
+                <p class="text-muted">Every loan decision and client interaction is guided by four foundational standards.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center bg-light">
+                        <div class="rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; background-color: #0b2545; color: #d4af37;">
+                            <i class="bi bi-shield-lock fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0b2545;">Radical Transparency</h5>
+                        <p class="text-muted small mb-0">Clear interest rates, exact monthly installments, and zero hidden processing fees from day one.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center bg-light">
+                        <div class="rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; background-color: #0b2545; color: #d4af37;">
+                            <i class="bi bi-speedometer2 fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0b2545;">Responsible Speed</h5>
+                        <p class="text-muted small mb-0">Streamlined underwriting delivers credit decisions within 24 hours when timing matters most.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center bg-light">
+                        <div class="rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; background-color: #0b2545; color: #d4af37;">
+                            <i class="bi bi-people fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0b2545;">Human Empathy</h5>
+                        <p class="text-muted small mb-0">Dedicated advisors listen to your story rather than reducing you to an automated score.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center bg-light">
+                        <div class="rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-3" style="width: 56px; height: 56px; background-color: #0b2545; color: #d4af37;">
+                            <i class="bi bi-graph-up-arrow fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold" style="color: #0b2545;">Sustainable Growth</h5>
+                        <p class="text-muted small mb-0">We only approve loan amounts structured to help you succeed—never to trap you in debt.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS (3-STEP PROCESS) -->
+    <section class="py-5 text-white" style="background-color: #0b2545;">
+        <div class="container py-lg-4">
+            <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+                <span class="text-uppercase fw-bold small" style="color: #d4af37;">Simple Process</span>
+                <h2 class="fw-bold mt-1 text-white">How Borrowing With Us Works</h2>
+                <p class="text-light opacity-75 mb-0">From online application to mobile money or bank disbursement in three clear steps.</p>
+            </div>
+
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 h-100" style="background-color: rgba(255, 255, 255, 0.05);">
+                        <span class="badge rounded-circle fs-5 fw-bold mb-3 d-inline-flex align-items-center justify-content-center text-dark" style="width: 48px; height: 48px; background-color: #d4af37;">1</span>
+                        <h5 class="fw-bold text-white">Submit Your Application</h5>
+                        <p class="text-light opacity-75 small mb-0">Choose your loan amount in UGX or USD, select a repayment period, and complete our straightforward online form in minutes.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 h-100" style="background-color: rgba(255, 255, 255, 0.05);">
+                        <span class="badge rounded-circle fs-5 fw-bold mb-3 d-inline-flex align-items-center justify-content-center text-dark" style="width: 48px; height: 48px; background-color: #d4af37;">2</span>
+                        <h5 class="fw-bold text-white">Fast Advisor Review</h5>
+                        <p class="text-light opacity-75 small mb-0">A dedicated credit specialist verifies your KYC details and sends a clear Key Facts offer letter within 24 hours.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="p-4 rounded-4 h-100" style="background-color: rgba(255, 255, 255, 0.05);">
+                        <span class="badge rounded-circle fs-5 fw-bold mb-3 d-inline-flex align-items-center justify-content-center text-dark" style="width: 48px; height: 48px; background-color: #d4af37;">3</span>
+                        <h5 class="fw-bold text-white">Receive Your Funds</h5>
+                        <p class="text-light opacity-75 small mb-0">Once you review and sign the transparent facility agreement, funds are disbursed directly to your bank or mobile money account.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POLICIES & COMPLIANCE (Footer Anchor Targets) -->
+    <section class="py-5 bg-light border-top">
+        <div class="container py-lg-3">
+            <div class="mx-auto" style="max-width: 850px;">
+                <span class="text-uppercase fw-bold small" style="color: #d4af37;">Governance &amp; Compliance</span>
+                <h3 class="fw-bold mt-1 mb-4" style="color: #0b2545;">Policies &amp; Lending Disclosures</h3>
+
+                <div class="accordion shadow-sm rounded-4 overflow-hidden" id="policyAccordion">
+                    <!-- Privacy Policy -->
+                    <div class="accordion-item border-0" id="privacy">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePrivacy" aria-expanded="true" style="color: #0b2545;">
+                                Privacy Policy
+                            </button>
+                        </h2>
+                        <div id="collapsePrivacy" class="accordion-collapse collapse show" data-bs-parent="#policyAccordion">
+                            <div class="accordion-body text-muted small">
+                                <h4 class="h6 fw-bold text-dark">Privacy Policy</h4>
+                                <p><strong>Effective Date:</strong> December 1, 2026</p>
+
+                                <p>Chrisom Finance Trust ("we," "us," or "our") respects your privacy and is committed to protecting the confidentiality and security of your personal and financial information. This Privacy Policy explains how we collect, use, store, disclose, and safeguard your personal data when you visit our website, use our digital channels, or access our financial services, in strict compliance with the Data Protection and Privacy Act, Cap. 97 of the Republic of Uganda and applicable financial regulatory standards.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">1. Information We Collect</h5>
+                                <p>Depending on the products and services you use, we collect personal data directly from you, through your transactions, and from authorized verification partners. This includes identity and Know-Your-Customer (KYC) details such as your full name, date of birth, gender, nationality, National Identification Number (NIN), passport or identification documents, photographs, Tax Identification Number (TIN), and business registration records. We also collect contact information including your phone number, email address, physical or postal address, and next-of-kin details, alongside financial and credit data such as bank or mobile money account details, transaction histories, income and employment records, credit scores, collateral valuations, and guarantor information. Additionally, when you access our website or digital platforms, we automatically collect technical data including your IP address, device type, browser version, login timestamps, and cookie data.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">2. How We Use Your Information</h5>
+                                <p>We process your personal information solely for legitimate operational, contractual, and regulatory purposes. Specifically, we use your data to verify your identity, onboard you as a client, evaluate loan eligibility and creditworthiness, open and administer your accounts, disburse funds, and execute payment instructions. We also process your information to comply with statutory Anti-Money Laundering (AML), Counter-Terrorism Financing (CTF), and tax reporting obligations, as well as to prevent fraud, resolve customer inquiries, send transaction alerts, and—only where you have provided explicit consent—share updates regarding new financial products and services.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">3. Legal Basis for Processing</h5>
+                                <p>Under the Uganda Data Protection and Privacy Act, Cap. 97, Chrisom Finance Trust processes your personal data only when supported by a valid legal basis. We rely on contractual necessity to enter into and perform financial agreements with you, legal obligation to fulfill statutory and regulatory mandates, legitimate interests to safeguard our systems, manage risk, and recover debts, and explicit consent where required for optional communications or specific data processing activities.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">4. Sharing and Disclosure of Information</h5>
+                                <p>Chrisom Finance Trust treats your financial affairs with strict confidentiality and will never sell or rent your personal data to third parties. We disclose your information only under strict confidentiality and security obligations to regulatory and law enforcement authorities—including the Bank of Uganda, the Financial Intelligence Authority (FIA), the Personal Data Protection Office (PDPO), and the Uganda Revenue Authority (URA)—when required by law. We also share necessary information with Credit Reference Bureaus (CRBs), national identity and business registries (such as NIRA and URSB), payment networks, mobile network operators, and vetted third-party service providers such as cloud hosts, auditors, and legal advisors who process data strictly on our behalf.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">5. Cross-Border Data Transfers</h5>
+                                <p>While we primarily store and process personal data within Uganda, certain technical or payment operations—such as secure cloud hosting or international transfers—may involve transferring data outside Uganda. Whenever cross-border transfers occur, we ensure full compliance with Section 19 of the Data Protection and Privacy Act by verifying that the recipient jurisdiction provides an adequate level of data protection or by binding the recipient to enforceable contractual and technical safeguards.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">6. Data Security and Retention</h5>
+                                <p>We maintain comprehensive administrative, technical, and physical security controls—including data encryption, multi-factor authentication, firewalls, and restricted access protocols—to protect your personal information against unauthorized access, loss, or alteration. We retain your personal and transactional records for the duration of your relationship with Chrisom Finance Trust and for a minimum period of seven (7) to ten (10) years following account closure or final loan settlement, as required by Ugandan financial and anti-money laundering laws, after which your data is securely deleted or anonymized.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">7. Cookies and Digital Tracking</h5>
+                                <p>Our website uses strictly necessary cookies to ensure platform security, session stability, and core functionality, alongside optional analytical cookies that help us understand visitor traffic and improve user experience. You can modify your browser settings at any time to block or delete non-essential cookies, though disabling certain cookies may affect how parts of our website function.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">8. Your Privacy Rights</h5>
+                                <p>As a data subject under Ugandan law, you have the right to request access to the personal data we hold about you, request the correction or updating of inaccurate information, and object to the processing of your data, including opting out of direct marketing communications at any time. You may also request the erasure of your personal data where there is no overriding legal or regulatory obligation requiring us to retain it, and withdraw any previously granted consent without affecting the lawfulness of prior processing.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">9. Contact Us and Complaints</h5>
+                                <p class="mb-0">If you have any questions regarding this Privacy Policy or wish to exercise any of your data protection rights, please contact our Data Protection Officer at Chrisom Finance Trust, Plot 24, Financial Plaza, Kampala, Uganda, via email at <a href="mailto:privacy@chrisomfinance.com">privacy@chrisomfinance.com</a>, or by telephone at +256 773 434 207. If you are not satisfied with how we address your privacy concern, you have the right to lodge a formal complaint with the Personal Data Protection Office (PDPO) via their website at <a href="https://www.pdpo.go.ug" target="_blank" rel="noopener noreferrer">www.pdpo.go.ug</a>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Terms of Service -->
+                    <div class="accordion-item border-0 border-top" id="terms">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTerms" aria-expanded="false" style="color: #0b2545;">
+                                Terms of Service
+                            </button>
+                        </h2>
+                        <div id="collapseTerms" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
+                            <div class="accordion-body text-muted small">
+                                <h4 class="h6 fw-bold text-dark">Terms of Service</h4>
+                                <p><strong>Effective Date:</strong> December 1, 2026</p>
+
+                                <p>Welcome to Chrisom Finance Trust ("we," "us," or "our"). These Terms of Service ("Terms") govern your access to and use of our website, digital platforms, mobile channels, and financial products and services. By accessing our website, creating an account, applying for credit, or using any of our services, you confirm that you have read, understood, and agreed to be bound by these Terms and all applicable laws of the Republic of Uganda.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">1. Eligibility and Account Registration</h5>
+                                <p>To access our financial products and services, you must be at least eighteen (18) years of age, possess full legal capacity to enter into a binding contract, and satisfy our Know-Your-Customer (KYC) and Anti-Money Laundering (AML) verification requirements. When registering an account or applying for any facility, you agree to provide accurate, current, and complete information—including valid national identification, tax details, and financial disclosures—and to promptly notify us of any changes to your personal or business details.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">2. Scope of Financial Services</h5>
+                                <p>Chrisom Finance Trust provides savings, credit, investment, and related financial solutions subject to product-specific terms, facility letters, and loan agreements. Information published on our website is provided for general informational purposes and does not constitute a binding offer of credit or financial advice. All loan applications and financial facilities remain subject to formal credit assessment, collateral verification, internal approval, and the execution of definitive written agreements, which shall prevail in the event of any conflict with these general Terms.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">3. Account Security and User Responsibilities</h5>
+                                <p>You are solely responsible for maintaining the confidentiality of your account credentials, passwords, Personal Identification Numbers (PINs), and One-Time Passwords (OTPs), as well as for all activities and transactions conducted through your account. You must notify Chrisom Finance Trust immediately if you suspect any unauthorized access, security breach, or loss of your credentials or registered mobile device. We shall not be liable for any loss resulting from your failure to safeguard your access credentials or from acting upon instructions verified through your authenticated security details.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">4. Fees, Interest Rates, and Payments</h5>
+                                <p>All applicable interest rates, processing fees, administrative charges, penalties, and repayment schedules are disclosed in our tariff guide and your specific facility agreement prior to commitment. You agree to pay all principal amounts, accrued interest, and applicable fees on or before their respective due dates. Chrisom Finance Trust reserves the right to revise standard service fees and interest rates in accordance with applicable regulatory guidelines and your contract terms, subject to providing prior notice through our official communication channels.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">5. Prohibited Uses</h5>
+                                <p>You agree to use our website and financial services strictly for lawful purposes. You must not use our platforms to engage in money laundering, terrorist financing, fraud, unauthorized access, transmission of malicious software, or any activity that violates Ugandan financial regulations or infringes upon the rights of others. Chrisom Finance Trust reserves the right to monitor transactions, freeze or restrict accounts, suspend services, and report suspicious activities to the Financial Intelligence Authority (FIA) and relevant law enforcement agencies without prior notice where required by law.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">6. Intellectual Property Rights</h5>
+                                <p>All content available on the Chrisom Finance Trust website and digital platforms—including logos, trademarks, text, graphics, software, layout, and design elements—is the exclusive property of Chrisom Finance Trust or its licensors and is protected under Ugandan and international intellectual property laws. You may view and print materials solely for your personal, non-commercial use in connection with our services, and you may not copy, modify, distribute, or reproduce any content without our prior written consent.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">7. Limitation of Liability and Disclaimers</h5>
+                                <p>While we strive to ensure continuous availability and accuracy across our digital platforms, our website and online services are provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied. To the fullest extent permitted by Ugandan law, Chrisom Finance Trust shall not be liable for any indirect, incidental, consequential, or punitive damages, or for service interruptions caused by system maintenance, third-party telecommunications failures, cyber incidents beyond our reasonable control, or force majeure events.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">8. Suspension and Termination</h5>
+                                <p>You may request to close your account or terminate your use of our services at any time, provided that all outstanding loans, accrued interest, fees, and obligations to Chrisom Finance Trust have been settled in full. We reserve the right to suspend, restrict, or terminate your access to our website or financial services immediately if you breach these Terms, provide false or misleading information, default on your obligations, or where required to comply with a court order or regulatory directive.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">9. Governing Law and Dispute Resolution</h5>
+                                <p>These Terms of Service are governed by and construed in accordance with the laws of the Republic of Uganda. In the event of any dispute arising out of or relating to these Terms or our services, the parties shall first seek to resolve the matter amicably through our internal complaints resolution procedure. If a dispute remains unresolved, it shall be referred to the competent courts of jurisdiction in Kampala, Uganda.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">10. Amendments and Contact Information</h5>
+                                <p class="mb-0">Chrisom Finance Trust may update or modify these Terms of Service from time to time to reflect regulatory changes or operational updates, with revised versions taking effect upon publication on our website. For inquiries, support, or formal notices regarding these Terms, please contact us at Chrisom Finance Trust, Plot 24, Financial Plaza, Kampala, Uganda, via email at <a href="mailto:ashabamathewk@gmail.com">ashabamathewk@gmail.com</a>, or by telephone at +256 773 434 207.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lending Disclosures -->
+                    <div class="accordion-item border-0 border-top" id="disclosures">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDisclosures" aria-expanded="false" style="color: #0b2545;">
+                                Lending Disclosures
+                            </button>
+                        </h2>
+                        <div id="collapseDisclosures" class="accordion-collapse collapse" data-bs-parent="#policyAccordion">
+                            <div class="accordion-body text-muted small">
+                                <h4 class="h6 fw-bold text-dark">Lending Disclosures</h4>
+                                <p><strong>Effective Date:</strong> December 1, 2026</p>
+
+                                <p>Chrisom Finance Trust ("we," "us," or "our") is committed to transparent, fair, and responsible lending practices in accordance with the laws of the Republic of Uganda, including the Tier 4 Microfinance Institutions and Money Lenders Act, Cap. 61, and the Financial Consumer Protection Guidelines issued by the Uganda Microfinance Regulatory Authority (UMRA) and the Bank of Uganda. These Lending Disclosures outline key credit terms, cost structures, borrower rights, and obligations before you enter into any loan agreement with us.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">1. Regulatory Status and Responsible Lending Commitment</h5>
+                                <p>Chrisom Finance Trust operates in compliance with applicable Ugandan financial consumer protection standards. We adhere to responsible lending principles designed to prevent over-indebtedness by assessing your repayment capacity, existing financial obligations, and creditworthiness prior to approving any credit facility. All loan offers are subject to formal underwriting, Know-Your-Customer (KYC) verification, and execution of a written facility agreement.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">2. Interest Rates, Fees, and Total Cost of Credit</h5>
+                                <p>Before you sign a loan contract or accept a disbursement, Chrisom Finance Trust provides a standardized Key Facts Document and facility letter detailing the exact principal amount, applicable interest rate (expressed on a monthly and annual basis), calculation method (reducing balance or flat rate, as applicable), loan tenure, and total amount payable. We also clearly itemize all compulsory and conditional charges—including loan processing fees, appraisal or valuation fees, legal and stamp duty costs, credit life or collateral insurance premiums, and any third-party charges—so you understand the true total cost of credit upfront without hidden deductions.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">3. Repayment Schedules and Early Settlement</h5>
+                                <p>Your facility agreement specifies the exact installment amounts, payment frequency, due dates, and accepted repayment channels. You are entitled to receive periodic loan account statements showing principal reductions, interest paid, and remaining balances. Where permitted under your specific loan contract, you may prepay or settle your loan facility in full prior to the scheduled maturity date, subject only to the terms and any applicable early settlement provisions disclosed in your agreement.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">4. Late Payments, Default, and Debt Recovery</h5>
+                                <p>If you fail to make a scheduled repayment on or before its due date, late payment penalties or default interest may accrue strictly at the rates disclosed in your facility agreement. Continued default may affect your credit standing and result in enforcement of pledged collateral or guarantor obligations in accordance with Ugandan law. Chrisom Finance Trust strictly follows ethical debt collection standards and prohibits harassment, intimidation, public shaming, or unauthorized contact with third parties who are not registered guarantors or next of kin.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">5. Credit Reference Bureau (CRB) Reporting</h5>
+                                <p>By applying for or accepting a credit facility from Chrisom Finance Trust, you acknowledge that we may obtain your credit report from licensed Credit Reference Bureaus (CRBs) to evaluate your application and report both positive and negative repayment performance throughout the lifecycle of your loan. Timely repayments help build a positive credit history, whereas defaults or persistent arrears may negatively impact your ability to access future credit from financial institutions.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">6. Guarantors and Collateral Security</h5>
+                                <p>Where a loan facility requires security or a personal guarantee, all pledged assets must be lawfully owned and free from undisclosed encumbrances. Prior to signing a guarantee agreement, prospective guarantors are provided with written disclosures explaining the nature and extent of their financial liability, the total guaranteed amount, and the legal consequences should the primary borrower default.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">7. Cooling-Off Period and Right to Plain-Language Explanation</h5>
+                                <p>You have the right to request a clear, plain-language explanation of all loan terms, risks, and costs before signing any credit agreement, and to take a copy of the draft contract for independent review. Where applicable under regulatory guidelines, eligible borrowers may also exercise statutory cooling-off rights within the stipulated timeframe, subject to returning any disbursed principal and accrued costs.</p>
+
+                                <h5 class="h6 fw-bold text-dark mt-3">8. Complaints Handling and Regulatory Escalation</h5>
+                                <p class="mb-0">If you have any questions regarding your loan terms, billing statements, or lending disclosures, or if you wish to lodge a complaint, please contact our Customer Relations and Compliance Team at Chrisom Finance Trust, Plot 24, Financial Plaza, Kampala, Uganda, via email at <a href="mailto:ashabamathewk@gmail.com">ashabamathewk@gmail.com</a>, or by telephone at +256 773 434 207. We investigate all complaints promptly and impartially. If a complaint is not resolved to your satisfaction, you have the right to escalate the matter to the Uganda Microfinance Regulatory Authority (UMRA) via their website at <a href="https://umra.go.ug" target="_blank" rel="noopener noreferrer">www.umra.go.ug</a>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION (CTA) BANNER -->
+    <section class="py-5 text-white" style="background: linear-gradient(135deg, #0b2545 0%, #133863 100%);">
+        <div class="container py-3">
+            <div class="row align-items-center justify-content-between g-4">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold mb-2">Partner With a Lender You Can Trust</h2>
+                    <p class="text-light opacity-75 mb-0">
+                        Start your application online today or reach out to speak directly with a loan advisor.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-column flex-sm-row justify-content-lg-end gap-3">
+                        <a href="apply.html" class="btn btn-lg px-4 py-3 fw-bold text-dark shadow" style="background-color: #d4af37;">
+                            Apply Now
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg px-4 py-3 fw-semibold">
+                            Contact Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-white pt-5 pb-4" style="background-color: #071930;">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <!-- Brand Column -->
+                <div class="col-lg-4">
+                    <a class="navbar-brand fw-bold d-block mb-3" href="../Chrisom.html">
+                        <span class="tracking-wide text-white">CHRISOM <span style="color: #d4af37;">FINANCE TRUST</span></span>
+                    </a>
+                    <p class="text-light opacity-75 small mb-3">
+                        Empowering individuals and growing businesses with fast, transparent, and responsible financing solutions.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="contact.html" class="text-white opacity-75" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="contact.html" class="text-white opacity-75" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+                        <a href="contact.html" class="text-white opacity-75" aria-label="Twitter"><i class="bi bi-twitter-x fs-5"></i></a>
+                        <a href="contact.html" class="text-white opacity-75" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Company</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="../Chrisom.html" class="text-light opacity-75 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-light opacity-75 text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-light opacity-75 text-decoration-none">Contact</a></li>
+                        <li><a href="portal.html" class="text-light opacity-75 text-decoration-none">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Loan Products -->
+                <div class="col-6 col-lg-3">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Loan Products</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="apply.html?loan=personal" class="text-light opacity-75 text-decoration-none">Personal Loans</a></li>
+                        <li class="mb-2"><a href="apply.html?loan=business" class="text-light opacity-75 text-decoration-none">Business &amp; SME Loans</a></li>
+                        <li class="mb-2"><a href="apply.html?loan=emergency" class="text-light opacity-75 text-decoration-none">Emergency Quick Cash</a></li>
+                        <li><a href="../Chrisom.html#calculator" class="text-light opacity-75 text-decoration-none">Loan Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Contact Us</h6>
+                    <ul class="list-unstyled small text-light opacity-75">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2" style="color: #d4af37;"></i>Plot 24, Financial Plaza, Kampala</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2" style="color: #d4af37;"></i>+256 773 434 207</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2" style="color: #d4af37;"></i>ashabamathewk@gmail.com</li>
+                        <li><i class="bi bi-clock me-2" style="color: #d4af37;"></i>Mon &ndash; Fri: 8:00 AM &ndash; 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Legal & Copyright -->
+            <div class="row pt-4 align-items-center small text-light opacity-75">
+                <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                    &copy; 2026 Chrisom Finance Trust. All rights reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="about.html#privacy" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="about.html#terms" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="about.html#disclosures" class="text-light text-decoration-none">Lending Disclosures</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Vanilla JS for Persistent Currency Switcher & Accordion Hash Auto-Open -->
+    <script>
+        const CURRENCY_STORAGE_KEY = 'chrisom_currency';
+
+        function applyCurrencyUI(currency) {
+            const normalized = currency === 'UGX' ? 'UGX' : 'USD';
+            localStorage.setItem(CURRENCY_STORAGE_KEY, normalized);
+
+            const labelEl = document.getElementById('activeCurrencyLabel');
+            if (labelEl) {
+                labelEl.innerText = normalized;
+            }
+
+            document.querySelectorAll('[data-currency-option]').forEach((btn) => {
+                btn.classList.toggle('active', btn.getAttribute('data-currency-option') === normalized);
+            });
+        }
+
+        document.querySelectorAll('[data-currency-option]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                applyCurrencyUI(btn.getAttribute('data-currency-option'));
+            });
+        });
+
+        applyCurrencyUI(localStorage.getItem(CURRENCY_STORAGE_KEY) || 'USD');
+
+        function openAccordionFromHash() {
+            const hash = window.location.hash;
+            if (!hash) return;
+            const targetItem = document.querySelector(hash);
+            if (targetItem) {
+                const collapseEl = targetItem.querySelector('.accordion-collapse');
+                if (collapseEl && !collapseEl.classList.contains('show')) {
+                    new bootstrap.Collapse(collapseEl, { toggle: true });
+                }
+            }
+        }
+
+        window.addEventListener('hashchange', openAccordionFromHash);
+        openAccordionFromHash();
+    </script>
+</body>
+</html>

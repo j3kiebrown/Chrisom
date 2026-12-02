@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Chrisom Finance Trust</title>
+    <link rel="stylesheet" href="../Chrisom.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark shadow-sm py-3 sticky-top" style="background-color: #0b2545;">
+            <div class="container">
+                <!-- Brand Logo -->
+               <a href="Chrisom.html" class="navbar-brand">
+             <img src="../images/chrisom-navbar-logo.jpg" alt="Chrisom Finance Trust">
+                </a>
+
+                <!-- Mobile Toggle Button -->
+                <button aria-controls="chrisomNavbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler border-0" data-bs-target="#chrisomNavbar" data-bs-toggle="collapse" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar Links & CTAs -->
+                <div class="collapse navbar-collapse" id="chrisomNavbar">
+                    <ul class="navbar-nav ms-auto my-2 my-lg-0 align-items-lg-center">
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link text-white" href="../Chrisom.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown me-lg-4">
+                            <a class="nav-link dropdown-toggle text-white" href="#" id="loansDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Loan Products
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow" aria-labelledby="loansDropdown">
+                                <li><a class="dropdown-item" href="apply.html?loan=personal">Personal Loans</a></li>
+                                <li><a class="dropdown-item" href="apply.html?loan=business">Business & SME Loans</a></li>
+                                <li><a class="dropdown-item" href="apply.html?loan=emergency">Emergency Quick Cash</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="../Chrisom.html#calculator">Loan Calculator</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link text-white" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item me-lg-4">
+                            <a class="nav-link active fw-semibold" aria-current="page" href="contact.html" style="color: #d4af37;">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Top-Right Currency Switcher + Action Buttons -->
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-2 mt-3 mt-lg-0">
+                        <div class="dropdown">
+                            <button class="btn btn-outline-light btn-sm px-3 py-2 fw-semibold dropdown-toggle d-flex align-items-center justify-content-between gap-1" type="button" id="currencySwitcherBtn" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-cash-coin" style="color: #d4af37;"></i>
+                                <span id="activeCurrencyLabel">USD</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end border-0 shadow" aria-labelledby="currencySwitcherBtn">
+                                <li>
+                                    <button class="dropdown-item d-flex justify-content-between align-items-center active" type="button" data-currency-option="USD">
+                                        <span>US Dollar (USD)</span>
+                                        <small class="text-muted ms-2">$</small>
+                                    </button>
+                                </li>
+                                <li>
+                                    <button class="dropdown-item d-flex justify-content-between align-items-center" type="button" data-currency-option="UGX">
+                                        <span>Ugandan Shilling (UGX)</span>
+                                        <small class="text-muted ms-2">UGX</small>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="portal.html" class="btn btn-outline-light btn-sm px-3 py-2 fw-semibold">Client Portal</a>
+                        <a href="apply.html" class="btn btn-sm px-4 py-2 fw-bold text-dark" style="background-color: #d4af37;">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER BANNER -->
+    <section class="py-5 text-white" style="background: linear-gradient(135deg, #0b2545 0%, #133863 100%);">
+        <div class="container py-lg-4 text-center">
+            <span class="badge rounded-pill px-3 py-2 mb-3 fw-semibold text-dark" style="background-color: #d4af37;">
+                We're Here to Help
+            </span>
+            <h1 class="display-5 fw-bold mb-3">Get in Touch With Our Team</h1>
+            <p class="lead text-light opacity-75 mx-auto mb-0" style="max-width: 680px;">
+                Have questions about loan eligibility, repayment schedules, or business financing? Reach out and speak directly with a dedicated loan advisor.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT CARDS & MESSAGE FORM -->
+    <section class="py-5 bg-light">
+        <div class="container py-lg-4">
+            <div class="row g-5">
+                <!-- Left Column: Direct Contact Details -->
+                <div class="col-lg-5">
+                    <span class="text-uppercase fw-bold small" style="color: #d4af37;">Reach Out</span>
+                    <h2 class="fw-bold mt-1 mb-3" style="color: #0b2545;">Contact Information</h2>
+                    <p class="text-muted mb-4">
+                        Visit our office during business hours or contact us by phone or email for prompt assistance.
+                    </p>
+
+                    <div class="d-flex flex-column gap-3">
+                        <!-- Address Card -->
+                        <div class="card border-0 shadow-sm rounded-4 p-3">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 48px; height: 48px; background-color: #0b2545; color: #d4af37;">
+                                    <i class="bi bi-geo-alt fs-5"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1" style="color: #0b2545;">Head Office</h6>
+                                    <p class="text-muted small mb-0">Plot 24, Financial Plaza, Kampala, Uganda</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="card border-0 shadow-sm rounded-4 p-3">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 48px; height: 48px; background-color: #0b2545; color: #d4af37;">
+                                    <i class="bi bi-telephone fs-5"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1" style="color: #0b2545;">Phone & WhatsApp</h6>
+                                    <p class="text-muted small mb-0">+256 773 434 207</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Email Card -->
+                        <div class="card border-0 shadow-sm rounded-4 p-3">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 48px; height: 48px; background-color: #0b2545; color: #d4af37;">
+                                    <i class="bi bi-envelope fs-5"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1" style="color: #0b2545;">Email Support</h6>
+                                    <p class="text-muted small mb-0">ashabamathewk@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hours Card -->
+                        <div class="card border-0 shadow-sm rounded-4 p-3">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 48px; height: 48px; background-color: #0b2545; color: #d4af37;">
+                                    <i class="bi bi-clock fs-5"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1" style="color: #0b2545;">Working Hours</h6>
+                                    <p class="text-muted small mb-0">Monday – Friday: 8:00 AM – 5:00 PM<br>Saturday: 9:00 AM – 1:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Contact Form -->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow rounded-4 p-4 p-md-5 bg-white">
+                        <h3 class="fw-bold mb-1" style="color: #0b2545;">Send Us a Message</h3>
+                        <p class="text-muted small mb-4">Fill out the form below and a loan officer will respond within 2 business hours.</p>
+
+                        <!-- Success Alert (Hidden by default) -->
+                        <div class="alert alert-success d-none rounded-3" id="contactSuccess" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            <strong>Message Received!</strong> Thank you for contacting Chrisom Finance Trust. An advisor will follow up shortly.
+                        </div>
+
+                        <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="fullName" class="form-label fw-semibold small">Full Name *</label>
+                                    <input type="text" class="form-control" id="fullName" placeholder="e.g. Sarah Namukasa" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="phoneNumber" class="form-label fw-semibold small">Phone Number *</label>
+                                    <input type="tel" class="form-control" id="phoneNumber" placeholder="e.g. +256 700 123 456" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="emailAddress" class="form-label fw-semibold small">Email Address *</label>
+                                    <input type="email" class="form-control" id="emailAddress" placeholder="you@example.com" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="inquiryTopic" class="form-label fw-semibold small">Topic</label>
+                                    <select class="form-select" id="inquiryTopic">
+                                        <option value="general">General Inquiry</option>
+                                        <option value="personal">Personal Loan Question</option>
+                                        <option value="business">Business / SME Financing</option>
+                                        <option value="repayment">Existing Loan & Repayment Support</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="messageText" class="form-label fw-semibold small">How Can We Help? *</label>
+                                    <textarea class="form-control" id="messageText" rows="5" placeholder="Tell us a bit about what you need..." required></textarea>
+                                </div>
+
+                                <div class="col-12 pt-2">
+                                    <button type="submit" class="btn btn-lg w-100 py-3 fw-bold text-dark shadow-sm" style="background-color: #d4af37;">
+                                        Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FREQUENTLY ASKED QUESTIONS (FAQ) -->
+    <section class="py-5 bg-white">
+        <div class="container py-lg-3">
+            <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+                <span class="text-uppercase fw-bold small" style="color: #d4af37;">Quick Answers</span>
+                <h2 class="fw-bold mt-1" style="color: #0b2545;">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="mx-auto" style="max-width: 800px;">
+                <div class="accordion shadow-sm rounded-4 overflow-hidden" id="faqAccordion">
+                    <div class="accordion-item border-0">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" style="color: #0b2545;">
+                                How fast will I get a decision on my loan application?
+                            </button>
+                        </h2>
+                        <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted small">
+                                Most complete applications are reviewed within 24 business hours. For Emergency Quick Cash requests submitted before noon, same-day approval and disbursement are often available.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 border-top">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" style="color: #0b2545;">
+                                What documents do I need to apply?
+                            </button>
+                        </h2>
+                        <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted small">
+                                For personal and emergency loans, you will need a valid National ID or Passport, proof of steady income (recent payslips or 3 months of bank/mobile money statements), and active contact details. Business loans also require basic business registration or trading records.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 border-top">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" style="color: #0b2545;">
+                                Can I pay off my loan early without extra fees?
+                            </button>
+                        </h2>
+                        <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-muted small">
+                                Yes. Chrisom Finance Trust charges zero early settlement penalties, allowing you to clear your balance ahead of schedule and save on interest.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-white pt-5 pb-4" style="background-color: #071930;">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <!-- Brand Column -->
+                <div class="col-lg-4">
+                    <a class="navbar-brand fw-bold d-block mb-3" href="../Chrisom.html">
+                        <span class="tracking-wide text-white">CHRISOM <span style="color: #d4af37;">FINANCE TRUST</span></span>
+                    </a>
+                    <p class="text-light opacity-75 small mb-3">
+                        Empowering individuals and growing businesses with fast, transparent, and responsible financing solutions.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="contact.html" class="text-white opacity-75" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="contact.html" class="text-white opacity-75" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+                        <a href="contact.html" class="text-white opacity-75" aria-label="Twitter"><i class="bi bi-twitter-x fs-5"></i></a>
+                        <a href="contact.html" class="text-white opacity-75" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Company</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="../Chrisom.html" class="text-light opacity-75 text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-light opacity-75 text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-light opacity-75 text-decoration-none">Contact</a></li>
+                        <li><a href="portal.html" class="text-light opacity-75 text-decoration-none">Client Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Loan Products -->
+                <div class="col-6 col-lg-3">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Loan Products</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="apply.html?loan=personal" class="text-light opacity-75 text-decoration-none">Personal Loans</a></li>
+                        <li class="mb-2"><a href="apply.html?loan=business" class="text-light opacity-75 text-decoration-none">Business & SME Loans</a></li>
+                        <li class="mb-2"><a href="apply.html?loan=emergency" class="text-light opacity-75 text-decoration-none">Emergency Quick Cash</a></li>
+                        <li><a href="../Chrisom.html#calculator" class="text-light opacity-75 text-decoration-none">Loan Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3" style="color: #d4af37;">Contact Us</h6>
+                    <ul class="list-unstyled small text-light opacity-75">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2" style="color: #d4af37;"></i>Plot 24, Financial Plaza, Kampala</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2" style="color: #d4af37;"></i>+256 773 434 207</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2" style="color: #d4af37;"></i>ashabamathewk@gmail.com</li>
+                        <li><i class="bi bi-clock me-2" style="color: #d4af37;"></i>Mon – Fri: 8:00 AM – 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Legal & Copyright -->
+            <div class="row pt-4 align-items-center small text-light opacity-75">
+                <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                    &copy; 2026 Chrisom Finance Trust. All rights reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="about.html#privacy" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="about.html#terms" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="about.html#disclosures" class="text-light text-decoration-none">Lending Disclosures</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Persistent Currency Switcher & Form Submission Handler -->
+    <script>
+        const CURRENCY_STORAGE_KEY = 'chrisom_currency';
+
+        function applyCurrencyUI(currency) {
+            const normalized = currency === 'UGX' ? 'UGX' : 'USD';
+            localStorage.setItem(CURRENCY_STORAGE_KEY, normalized);
+
+            const labelEl = document.getElementById('activeCurrencyLabel');
+            if (labelEl) {
+                labelEl.innerText = normalized;
+            }
+
+            document.querySelectorAll('[data-currency-option]').forEach((btn) => {
+                btn.classList.toggle('active', btn.getAttribute('data-currency-option') === normalized);
+            });
+        }
+
+        document.querySelectorAll('[data-currency-option]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                applyCurrencyUI(btn.getAttribute('data-currency-option'));
+            });
+        });
+
+        applyCurrencyUI(localStorage.getItem(CURRENCY_STORAGE_KEY) || 'USD');
+
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            document.getElementById('contactSuccess').classList.remove('d-none');
+            document.getElementById('contactForm').reset();
+        }
+    </script>
+</body>
+</html>
